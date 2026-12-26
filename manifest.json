@@ -1,0 +1,27 @@
+{
+  "name": "ファイルナマエ｜ファイル名をルールどおりにつけ直す",
+  "short_name": "ファイルナマエ",
+  "description": "「年度_日付_分掌_名前_版」のような学校のルールを決めておけば、ファイルをまとめて入れるだけで新しい名前の案が並びます。元の名前から日付や学年、版を読みとり、使えない文字・全角英数字・「最終」「コピー」などの困る名前もチェック。名前を直し",
+  "id": "/file-namae/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#1d4ed8",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
